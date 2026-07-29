@@ -1,0 +1,6 @@
+Name: Lady Lhyka Javier
+Course & Section: BSDSA 2
+Student Number: 25-2826
+
+Hello! This is my first Github Repository. 
+I am Learning hot to use Github for version control
